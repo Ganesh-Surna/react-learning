@@ -1,0 +1,52 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container{
+    width: 100%;
+    height: 100vh;
+    background-color: #b2fff5;
+}
+
+.list-container{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.list-item{
+    border: 1px solid #000;
+}
+
+.list-item .title{
+    font-size: 16px;
+    font-weight: bold;
+    color: #c50808;
+}
+
+.list-item .description{
+    font-size: 14px;
+    font-weight: normal;
+}
+
+.address-container{
+    background-color: #f8e29a;
+    padding: 10px;
+}
+
+.list-of-strings-container{
+    background-color: #f18383;
+    padding: 10px;
+}
+
+.list-of-objects-container{
+    background-color: #83f192;
+    padding: 10px;
+}
+
+h2{
+    font-size: 50px;
+    color: #08c531;
+}
